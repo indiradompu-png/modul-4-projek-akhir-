@@ -1,1 +1,4 @@
-# modul-4-projek-akhir-
+ - Nama :indira
+ - kelas :1B
+ - Nim : 260306044
+ - Prodi : Teknologi Informasi
